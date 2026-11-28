@@ -1,0 +1,16 @@
+# dependencies / build output
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+tsconfig.tsbuildinfo
+*.log
+.DS_Store
+
+# local-only material: notes, screenshots, dev scripts, fixtures
+/docs/
+/scripts/
+/shots-*/
+/*.png
+/学生名单.csv
+/工作簿.xlsx
